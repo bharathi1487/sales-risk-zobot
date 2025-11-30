@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Sales Loss Predictor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<main class="card">
+
+    <h1>AI Sales Loss Predictor</h1>
+    <p class="subtitle">Predicts risks and gives smart sales suggestions</p>
+    <hr>
+
+    <form id="salesForm">
+
+        <label for="dealValue">Deal Value</label>
+        <input id="dealValue" type="number" placeholder="Enter value">
+
+        <label for="dealStage">Deal Stage</label>
+        <select id="dealStage">
+            <option value="">-- Select Stage --</option>
+            <option value="prospecting">Prospecting</option>
+            <option value="qualification">Qualification</option>
+            <option value="proposal_sent">Proposal Sent</option>
+            <option value="negotiation">Negotiation</option>
+            <option value="closed_won">Closed Won</option>
+            <option value="closed_lost">Closed Lost</option>
+        </select>
+
+        <label for="lastContactDate">Last Contact Date</label>
+        <input id="lastContactDate" type="date">
+
+        <label for="customerActivityScore">Customer Activity Score</label>
+        <input id="customerActivityScore" type="number" min="0" max="10" placeholder="0 - 10">
+
+        <label for="feedback">Notes / Customer Feedback</label>
+        <textarea id="feedback" rows="4" placeholder="Type customer feedback here..."></textarea>
+
+        <button id="predictBtn" type="button">Predict Risk</button>
+
+    </form>
+
+    <h3>Prediction</h3>
+
+    <div id="predictionResults">
+        <ul>
+            <li id="riskReason"></li>
+            <li id="nextActions"></li>
+            <li id="behaviorPatterns"></li>
+            <li id="followUps"></li>
+        </ul>
+    </div>
+
+    <footer>
+        <p>© 2025 AI Sales Loss Predictor</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.com/widget?wc=siqcaf415f4450eb748970b4cb18eb4b56541420c991a7bb1e93e368dff9a4ae8ba" defer></script>
+
+
+</body>
+</html>
